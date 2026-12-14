@@ -6,7 +6,7 @@ Dự án thực hành Git nhóm 4 học sinh.
 |---|---|---|
 | HS1 | Nguyễn Hương Đào | Trang chủ |
 | HS2 | Nguyễn Trung Hiếu | Sản phẩm |
-| HS3 | Chưa điền | Đăng nhập |
-| HS4 | Chưa điền | Liên hệ / giỏ hàng |
+| HS3 | Nguyễn Xuân Tùng | Đăng nhập |
+| HS4 | Nguyễn Văn Thắng | Liên hệ / giỏ hàng |
 
 Mở index.html bằng trình duyệt.
