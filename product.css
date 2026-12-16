@@ -4,14 +4,14 @@ body {
 }
 
 h1 {
-  color: #1f4e78;
+  color: blue;
 }
 
 ul {
-  list-style-type: square;
   padding-left: 20px;
 }
 
 li {
   margin-bottom: 8px;
+  font-size:13px
 }
